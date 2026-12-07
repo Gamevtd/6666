@@ -1,0 +1,16 @@
+local zf = workspace.Enemies
+while wait() do
+for i,v in pairs(zf:GetChildren()) do
+local args = {
+	v,
+	v:WaitForChild("Head"),
+	vector.create(0,0,0),
+	0,
+	"B9"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("ShootEnemy"):FireServer(unpack(args))
+
+
+
+end
+end
